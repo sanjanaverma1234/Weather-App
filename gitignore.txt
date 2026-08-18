@@ -1,0 +1,14 @@
+# API Keys / Environment Variables
+.env
+.env.local
+.env.*.local
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
